@@ -7,3 +7,4 @@ def product_list(request):
     context = {"data": "Product List new"}
     return render(request, 'cloths.html', context=context)
 
+
