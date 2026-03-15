@@ -1,0 +1,90 @@
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 5px;
+}
+
+.product-card {
+    width: 100%;
+    background-color: #FAFAFA;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: all 0.3s ease-in;
+    cursor: pointer;
+    padding: 10px;
+    color: var(--text-muted);
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+    transform: translateY(-3px);
+    color: var(--text-main);
+}
+
+
+.sidebar-menu {
+    display: flex;
+    height: 100vh;
+    position: fixed;
+    flex-direction: column;
+    list-style-type: none;
+    margin-top: 30px;
+
+}
+
+.sidebar-menu ul {
+    list-style: none;
+    margin-left: 5px;
+}
+
+
+.sidebar-menu li > p {
+    list-style: none;
+    display: inline-block;
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: all 0.3s ease-in;
+}
+
+
+.sidebar-menu li:hover > p {
+    color: var(--text-main);
+    transform: translateX(5px);
+}
+
+.sidebar-menu li {
+    position: relative;
+}
+
+.submenu {
+    display: none;
+    width: 130px;
+    padding: 25px;
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    background-color: var(--bg-color);
+    z-index: 10;
+    transition: all 0.6s ease-in;
+    border-bottom-left-radius: 35px;
+    border-top-right-radius: 35px;
+    color: var(--text-muted);
+
+}
+
+.sidebar-menu li:hover .submenu {
+    display: block;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.sidebar-menu li:hover .submenu  a:hover {
+    display: inline-block;
+
+    color: var(--text-main);
+    transform: translateX(5px);
+}
+.submenu li a {
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: all 0.3s ease-in;
+}

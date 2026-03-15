@@ -1,22 +1,26 @@
 <!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     {% load static %}
-    <title>Empire Shop | {% block title %} None {% endblock %}</title>
+    <title>Homebussiness</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{% static 'css/base.css' %}">
+     {% block extra_css %}{% endblock %}
 </head>
 <body>
   <div class="page">
-     <header class="header">
-       {% include 'partials/header.html' %}
-     </header>
+
       <aside class="sidebar">
        {% block sidebar %}{% endblock %}
       </aside>
       <main class="main">
           {% block content %}{% endblock %}
       </main>
-      <footer class="footer">
-          <p> Footer</p>
-      </footer>
   </div>
 </body>
+</html>

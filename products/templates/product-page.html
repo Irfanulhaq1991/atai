@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load static %}
+{% static 'images/no_image.png' as default_image %}
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/products-page.css' %}">
+{% endblock %}
+{% block sidebar %}
+    <div class="sidebar-menu">
+        <h2 style="margin-bottom: 20px">Categories</h2>
+        <ul>
+            <li>
+                 <p>Cloths</p>
+                <ul class="submenu">
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>Footwear</p>
+                <ul class="submenu">
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                </ul>
+            </li>
+            <li>
+                <p>Underwear</p>
+                <ul class="submenu">
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+{% endblock %}
+{% block content %}
+
+    <div class="products">
+        {% for product in products %}
+            <div class="product-card">
+                {% if product.image %}
+                    <img width="100%" height="80%" src="{{ product.image }}" class="product-image"
+                         alt="{{ product.name }}">
+                {% else %}
+                    <img width="100%" height="85%" src="{{ default_image }}" class="product-image"
+                         alt="{{ product.name }}">
+                {% endif %}
+                <div class="product-info">
+                    <h6 class="product-name">{{ product.name }}</h6>
+                    <p class="product-price">Rs.{{ product.price }}</p>
+                </div>
+            </div>
+        {% endfor %}
+    </div>
+{% endblock %}
