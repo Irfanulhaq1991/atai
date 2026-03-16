@@ -9,7 +9,7 @@
         <h2 style="margin-bottom: 20px">Categories</h2>
         <ul>
             <li>
-                 <p>Cloths</p>
+                <p class="category-toggle" style="cursor: pointer;">Cloths</p>
                 <ul class="submenu">
                     <li><a href="#">Men</a></li>
                     <li><a href="#">Women</a></li>
@@ -17,7 +17,7 @@
                 </ul>
             </li>
             <li>
-                <p>Footwear</p>
+                <p class="category-toggle" style="cursor: pointer;">Footwear</p>
                 <ul class="submenu">
                     <li><a href="#">Men</a></li>
                     <li><a href="#">Women</a></li>
@@ -25,7 +25,7 @@
                 </ul>
             </li>
             <li>
-                <p>Underwear</p>
+                <p class="category-toggle" style="cursor: pointer;">Underwear</p>
                 <ul class="submenu">
                     <li><a href="#">Men</a></li>
                     <li><a href="#">Women</a></li>
@@ -36,6 +36,11 @@
     </div>
 
 {% endblock %}
+
+{% block extra_js %}
+<script src="{% static 'js/product-menu.js' %}"></script>
+{% endblock %}
+
 {% block content %}
 
     <div class="products">
