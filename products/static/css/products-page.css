@@ -61,7 +61,6 @@
     max-height: 0;
     opacity: 0;
     overflow: hidden;
-    transition: all 0.8s ease-in-out;
     margin-left: 5px;
     font-size: 15px;
     color: var(--text-muted);
@@ -72,6 +71,7 @@
     opacity: 1;
     color: var(--text-muted);
     transform: translateY(1px);
+    transition: all 1s ease-in-out;
 }
 
 .submenu li a{
