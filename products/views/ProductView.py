@@ -4,7 +4,7 @@ from django.shortcuts import render
 
 
 def product_list(request):
-    image_url = "https://framerusercontent.com/images/9QWbD09NR3CegcJizVNbaREt4.png?width=1500&height=1501"
+    image_url = "https://framerusercontent.com/images/asOarCGpeP6Gl17sGLG1MQeUQJ4.png?width=1500&height=1500"
     products = [
         {
             "name": f"Classic Tee {index}",

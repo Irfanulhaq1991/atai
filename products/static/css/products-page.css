@@ -2,6 +2,8 @@
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
     gap: 5px;
+    border-left: 1px solid var(--border-color);
+    padding-left: 25px;
 }
 
 .product-card {
