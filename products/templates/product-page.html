@@ -42,10 +42,10 @@
         {% for product in products %}
             <div class="product-card">
                 {% if product.image %}
-                    <img width="100%" height="80%" src="{{ product.image }}" class="product-image"
+                    <img  src="{{ product.image }}"
                          alt="{{ product.name }}">
                 {% else %}
-                    <img width="100%" height="85%" src="{{ default_image }}" class="product-image"
+                    <img  src="{{ default_image }}"
                          alt="{{ product.name }}">
                 {% endif %}
                 <div class="product-info">
