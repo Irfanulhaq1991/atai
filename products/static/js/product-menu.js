@@ -1,9 +1,14 @@
 let lastMnu = null
 document.querySelectorAll('.category-toggle').forEach(toggle => {
     toggle.onclick = function () {
-        const currentSubmenu = this.nextElementSibling;
-        lastMnu?.classList.remove('visible');
-        currentSubmenu.classList.toggle('visible');
-        lastMnu = currentSubmenu.classList.contains('visible') ? currentSubmenu : null;
+      const submenu = this.nextElementSibling;
+
+        document.querySelectorAll('.submenu.visible').forEach(menu => {
+            if (menu !== submenu) {
+                menu.classList.remove('visible');
+            }
+        });
+
+        submenu.classList.toggle('visible');
     };
 });

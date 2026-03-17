@@ -38,17 +38,12 @@
 {% endblock %}
 
 {% block content %}
+ {% static 'images/no_image.png' as default_img %}
 
     <div class="products">
         {% for product in products %}
             <div class="product-card">
-                {% if product.image %}
-                    <img src="{{ product.image }}"
-                         alt="{{ product.name }}">
-                {% else %}
-                    <img src="{{ default_image }}"
-                         alt="{{ product.name }}">
-                {% endif %}
+                <img src="{% if product.image_url %}{{ product.image_url }}{% else %}{{ default_img }}{% endif %}" alt="{{ product.name }}">
                 <div class="product-info">
                     <h6 class="product-name">{{ product.name }}</h6>
                     <p class="product-price">Rs.{{ product.price }}</p>

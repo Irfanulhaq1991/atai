@@ -1,5 +1,5 @@
+from django.contrib import admin
+from .Product import Product
 
-# # Category
-# Product
-# ProductImage
-# ProductVariant
+admin.site.register(Product)
+
