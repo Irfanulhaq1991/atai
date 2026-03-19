@@ -1,6 +1,7 @@
 from .base import *
 import os
 import dj_database_url
+from dotenv import load_dotenv
 
 
 env_file = BASE_DIR / '.env.staging'
@@ -19,7 +20,7 @@ MIDDLEWARE +=  [
 
 DATABASES = {
     'default': dj_database_url.config(
-        default=f"postgres://{os.getenv('DB_USER', 'postgres')}:{os.getenv('DB_PASSWORD', '')}@{os.getenv('DB_HOST', 'localhost')}:{os.getenv('DB_PORT', '5432')}/{os.getenv('DB_NAME', 'homebussiness_staging')}",
+        default=f"postgres://{os.getenv('DB_USER', 'postgres')}:{os.getenv('DB_PASSWORD', '')}@{os.getenv('DB_HOST', 'localhost')}:{os.getenv('DB_PORT', '5432')}/{os.getenv('DB_NAME', 'homebussiness_db')}",
         conn_max_age=600
     )
 }

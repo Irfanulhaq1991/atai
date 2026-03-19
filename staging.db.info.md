@@ -1,0 +1,6 @@
+Internal Database URL:  postgresql://homebussiness_db_user:GpyKjpPFkiB58E8bQfZFEo1leS48p1H2@dpg-d6u6ipfpm1nc73d1j9lg-a/homebussiness_db
+External Database URL: postgresql://homebussiness_db_user:GpyKjpPFkiB58E8bQfZFEo1leS48p1H2@dpg-d6u6ipfpm1nc73d1j9lg-a.frankfurt-postgres.render.com/homebussiness_db
+port: 5432
+Database Name:homebussiness_db
+user: homebussiness_db_user
+password:GpyKjpPFkiB58E8bQfZFEo1leS48p1H2
