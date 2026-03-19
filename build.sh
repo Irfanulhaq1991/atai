@@ -10,6 +10,3 @@ pip install -r requirements.txt
 
 # Convert static files
 python manage.py collectstatic --no-input
-
-# Run migrations
-python manage.py migrate
