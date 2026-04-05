@@ -1,5 +1,5 @@
 """
-WSGI config for config project.
+WSGI core for core project.
 
 It exposes the WSGI callable as a module-level variable named ``application``.
 
@@ -13,6 +13,6 @@ from django.core.wsgi import get_wsgi_application
 
 # Use environment variable to determine which settings to use, default to 'dev'
 ENVIRONMENT = os.getenv('DJANGO_ENV', 'dev')
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', f'config.settings.{ENVIRONMENT}')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', f'core.settings.{ENVIRONMENT}')
 
 application = get_wsgi_application()
