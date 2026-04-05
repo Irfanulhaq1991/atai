@@ -3,8 +3,11 @@ services:
     name: homebussiness-staging
     env: python
     buildCommand: ./build.sh
-    preDeployCommand: python manage.py migrate
-    startCommand: python -m gunicorn config.asgi:application -k uvicorn.workers.UvicornWorker
+    startCommand: |
+          echo "Running migrations..." && \
+          python manage.py migrate && \
+          echo "Starting server..." && \
+          python -m gunicorn config.asgi:application -k uvicorn.workers.UvicornWorker
     envVars:
       - key: DJANGO_ENV
         value: staging
